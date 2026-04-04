@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-finance-bg: #020617;
+  --color-finance-card: #0f172a;
+  --color-finance-border: #1e293b;
+  --color-finance-accent: #3b82f6;
+}
+
+:root {
+  background-color: var(--color-finance-bg);
+  color: #f8fafc;
+}
