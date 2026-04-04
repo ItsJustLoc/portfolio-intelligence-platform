@@ -1,0 +1,22 @@
+/* Create custom theme for finance dashboard and set global styles */
+
+@import "tailwindcss";
+
+@theme {
+  --color-finance-bg: #020617;
+  --color-finance-card: #0f172a;
+  --color-finance-border: #1e293b;
+  --color-finance-accent: #3b82f6;
+  
+  --font-sans: "Inter", "system-ui", "sans-serif";
+}
+
+:root {
+  background-color: var(--color-finance-bg);
+  color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
